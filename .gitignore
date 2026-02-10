@@ -1,8 +1,8 @@
 /Debug
-/build
-/.vscode
+build
+mx.scratch
 /.settings
+.vscode
 *.launch
-.clangd
-
-
+.project
+cppcheck_report.txt
