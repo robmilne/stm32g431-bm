@@ -1,0 +1,8 @@
+/Debug
+/build
+/.vscode
+/.settings
+*.launch
+.clangd
+
+
